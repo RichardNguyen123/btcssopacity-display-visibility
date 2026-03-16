@@ -1,0 +1,14 @@
+img {
+  /* transition: 1.5s; để làm mờ dần trong 1.5s  */
+  transition: 1.5s;
+}
+
+input:checked ~ img {
+  /* 1. mất ảnh và không gian chứa  */
+  /* display: none; */
+  /* 2. mất ảnh nhưng k mất không gian và không tương tác được  */
+  /* visibility: hidden; */
+  /* 3. làm mờ đi bằng opacity và không tương tác được thêm visibility để không tương tác được  */
+  opacity: 0;
+  visibility: hidden;
+}
